@@ -10,8 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/B.Tech-Electronics%20%26%20Communication-7C3AED?style=flat-square&logo=graduation-cap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CGPA-7.59%2F10-6D28D9?style=flat-square"/>
-  <img src="https://img.shields.io/badge/JEE%20Main-95.70%20Percentile-5B21B6?style=flat-square"/>
+  
   <img src="https://img.shields.io/badge/Location-Surat%2C%20India-4C1D95?style=flat-square&logo=google-maps&logoColor=white"/>
 </p>
 
@@ -19,7 +18,7 @@
   <a href="mailto:aditijain120404@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-aditijain120404-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://linkedin.com/in/aditi-jain">
+  <a href="https://www.linkedin.com/in/aditi-jain-244b842b8/">
     <img src="https://img.shields.io/badge/LinkedIn-Aditi%20Jain-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/aditi-jain">
@@ -38,7 +37,7 @@
 
 <img align="right" width="300" src="https://github-readme-stats.vercel.app/api?username=aditi-jain&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=7C3AED&text_color=c9d1d9"/>
 
-I am a first-year **B.Tech ECE student** at the **Indian Institute of Information Technology, Surat**, with a deep interest in systems programming, full-stack development, and competitive problem solving.
+I am a Third-year **B.Tech ECE student** at the **Indian Institute of Information Technology, Surat**, with a deep interest in systems programming, full-stack development, and competitive problem solving.
 
 I build software that is reliable, efficient, and purposeful — from browser extensions that improve focus, to distributed peer-to-peer file-sharing systems architected for real-world scale.
 
