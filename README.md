@@ -82,18 +82,6 @@ My engineering philosophy is rooted in **first principles thinking**: understand
 
 ---
 
-## Core CS Fundamentals
-
-<div align="center">
-
-| Domain | Proficiency | Details |
-|:---|:---:|:---|
-| Data Structures & Algorithms | ████████░░ Advanced | Arrays, Trees, Graphs, DP, Greedy, Binary Search |
-| Operating Systems | ███████░░░ Intermediate | Process management, scheduling, memory models |
-| Computer Networks | ███████░░░ Intermediate | TCP/IP, peer discovery, socket programming |
-| Database Management | ██████░░░░ Intermediate | Relational models, SQL, schema design |
-| Probability & Statistics | ██████░░░░ Intermediate | Discrete math, combinatorics, distributions |
-
 </div>
 
 ---
@@ -150,17 +138,6 @@ A full-stack distributed file-sharing system inspired by BitTorrent architecture
 
 ---
 
-## Education
-
-**Indian Institute of Information Technology, Surat**
-`2024 – 2028`
-
-B.Tech in Electronics and Communication Engineering
-
-- CGPA: **7.59 / 10**
-- JEE Main Percentile: **95.70**
-
----
 
 ## Competitive Programming
 
@@ -201,13 +178,6 @@ B.Tech in Electronics and Communication Engineering
 
 ---
 
-## GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aditi-jain&theme=darkhub&no-frame=true&no-bg=true&column=7&title_color=A78BFA"/>
-</p>
-
----
 
 ## Contribution Activity
 
@@ -217,45 +187,6 @@ B.Tech in Electronics and Communication Engineering
 
 ---
 
-## Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/aditi-jain/aditi-jain/output/github-contribution-grid-snake-dark.svg"/>
-</p>
-
----
-
-## Current Focus
-
-```yaml
-current_focus:
-  learning:
-    - Advanced Graph Algorithms and Dynamic Programming
-    - Systems Programming in C and C++
-    - Computer Networks and Socket Programming
-  building:
-    - Open source tools for developer productivity
-    - Distributed systems and peer-to-peer protocols
-    - Browser extensions and web APIs
-  exploring:
-    - Operating system internals
-    - Backend architecture patterns
-    - Competitive programming at higher ratings
-  open_to:
-    - Software Engineering Internships (2025/2026)
-    - Open Source Collaborations
-    - Research Opportunities in Systems or Distributed Computing
-    - Competitive Programming Teams and Hackathons
-```
-
----
-
-## Extracurricular
-
-- Served as **Event Host** at the Annual Cultural Fest of IIIT Surat — engaged live audiences and coordinated on-stage programming
-- Led **team coordination and communication** for large-scale student events, contributing to seamless execution across departments
-
----
 
 ## Connect
 
